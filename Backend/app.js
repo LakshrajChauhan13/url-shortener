@@ -22,11 +22,11 @@ app.use(cors({
 app.get('/', (req, res) => {
   const host = req.get('host');
   
-  if (host === 'oorly.in' || host === 'www.oorly.in') {
-    return res.redirect(301, 'https://app.oorly.in');
+  if (host === 'oorly.in' || host === 'www.oorly.in' || host === 'oorly.onrender.com') {
+    return res.redirect(301, 'https://oorly.vercel.app');
   }
   
-  res.send('URL Shortener API - Visit https://app.oorly.in');
+  res.send('URL Shortener API - Visit https://oorly.vercel.app');
 });
 
 app.use('/api/auth' , userAuthRouter)
