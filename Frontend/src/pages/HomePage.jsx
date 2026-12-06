@@ -125,7 +125,7 @@ const Homepage = () => {
                     Stop sending ugly links.
                 </h1>
                 <h6 className="text-[10px] px-4 sm:text-xl tracking-wide sm:tracking-widest  sm:mt-2 text-center text-neutral-400 font-sans-flex">
-                    Turn long, messy URLs into clean, custom links like oorly.in/brand. Free to use, easy to track.
+                    Turn long, messy URLs into clean, custom links like oorly.onrender.com/brand. Free to use, easy to track.
                 </h6>
             </div>
 
@@ -168,7 +168,7 @@ const Homepage = () => {
                 {/* <div className="absolute inset-0 bg-linear-to-r from-white/0 via-white/20 to-white/0 -translate-x-50 group-hover:translate-x-full transition-transform duration-500"></div> */}
                 {copied ? (
                   <div className="flex items-center space-x-1 animate-in zoom-in duration-200">
-                    <svg className="w-4 h-4 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                     </svg>
                     <span>Copied!</span>

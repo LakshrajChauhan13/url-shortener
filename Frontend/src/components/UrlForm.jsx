@@ -19,7 +19,7 @@ const UrlForm = ({handleSubmit , focused ,setFocused ,setLoading ,loading , setU
               placeholder="Enter your URL here..."
               className={`relative w-full bg-white/80 font-sans-flex px-3 py-3 sm:px-5 sm:py-4 tracking-wider -slate-50/80  backdrop-blur-sm border-2 rounded-xl text-slate-900 placeholder-slate-400 outline-none transition-all duration-300 ${
                 focused 
-                  ? 'border-slate-900 bg-white/90 shadow-lg transform scale-[1.02]' 
+                  ? 'border-slate-900 bg-white/90 shadow-lg transform ' 
                   : 'border-slate-200 hover:border-slate-300 hover:bg-white/60'
               }`}
               required
